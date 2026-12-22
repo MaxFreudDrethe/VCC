@@ -1,4 +1,4 @@
-2026-12-22T14:32:27.585898+00:00
+2026-12-22T16:50:00.848623+00:00
 repos_scanned=25
-heavy_configs_total=9603
-lite_total=127
+heavy_configs_total=22401
+lite_total=154
